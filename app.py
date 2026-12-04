@@ -11,7 +11,7 @@ REQUEST_COUNT = Counter(
 @app.route('/')
 def home():
     REQUEST_COUNT.inc()
-    return "return "DevOps Mini Project - Version 2!""
+    return "DevOps Mini Project - Version 2!"
 
 @app.route('/health')
 def health():
